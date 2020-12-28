@@ -1,3 +1,0 @@
-For expressions, here, perhaps, the standard syntax, almost all operators `+` `-` `*` `/` `<` `>` `>=` `=` `<=` are used. You can also use boolean operators `&` `|` - it don't work on numbers. These are not binary operators, but Boolean equivalent to `||` and `&&` from JavaScript. Expressions are used in many places, they can be passed as an argument to a function, or as an expression to set the value of a variable. For example:
-
-    set s = < expression >;
